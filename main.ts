@@ -11,7 +11,7 @@
 // Outside the grader's container, MAKEFUN_BOT_DIR and MAKEFUN_OUTPUT_DIR stand in for /bot and /output:
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
-// Entry post: the Lantern Catch agent-game video on X (one prompt, one tiny game), named in POST.json.
+// Entry post: the Lantern Catch agent-game video on X (one prompt, one tiny browser game), named in POST.json.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
