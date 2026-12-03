@@ -15,7 +15,9 @@
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
+// The gate reads the post itself; this program only hands POST.json over.
 const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? '/bot';
+// Output directory stands in for /output outside the grader container.
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
